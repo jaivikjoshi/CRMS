@@ -1,5 +1,7 @@
 # CRMS — Compliance Rules Microservice
 
+[![Tests](https://github.com/jaivikjoshi/CRMS/actions/workflows/tests.yml/badge.svg)](https://github.com/jaivikjoshi/CRMS/actions/workflows/tests.yml)
+
 A production-style microservice that evaluates compliance and tax rules for transactions. Send a transaction, get back taxability, rate, obligations, and a clear explanation of which rules applied—with full audit trails and versioned rulesets.
 
 ---

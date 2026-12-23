@@ -2,3 +2,9 @@
 .cursorindexingignore
 node_modules/
 frontend/dist/
+
+.env
+.env.*
+!.env.example
+__pycache__/
+*.egg-info/
